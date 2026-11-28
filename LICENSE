@@ -1,0 +1,35 @@
+Copyright (c) 2026 Kadir Kacır. Tüm hakları saklıdır.
+
+Bu beyan yalnızca bu depodaki özgün içeriği (sahibinin yazdığı metinler,
+diyagramlar ve ürettiği görseller) kapsar. Bu depo açık kaynak değildir.
+Özgün içerik yalnızca portföy ve inceleme amacıyla herkese açık olarak
+sunulmaktadır. Sahibinin yazılı izni olmadan kullanılamaz, kopyalanamaz,
+değiştirilemez veya dağıtılamaz.
+
+Üçüncü taraf içerik kendi lisans koşullarına tabidir ve yukarıdaki ifadenin
+kapsamında değildir. Örneğin:
+- Harita verisi içeren görseller OpenStreetMap verisinden üretilmiştir; bu
+  veri © OpenStreetMap katkıda bulunanlar, ODbL lisansı altındadır
+  (https://www.openstreetmap.org/copyright).
+- Ekran görüntülerinde görünen harita altlıkları, yazılım arayüzleri ve
+  araç modelleri (ör. QGroundControl, PX4, Gazebo) ilgili sahiplerinin
+  koşullarına tabidir.
+
+Planlanan açık kaynak karşılaştırma ortamı ayrı bir proje çıktısıdır; lisansı
+ayrıca duyurulacaktır ve bu dosyanın kapsamında değildir.
+
+---
+
+Copyright (c) 2026 Kadir Kacır. All rights reserved.
+
+This notice covers only the original content of this repository (text,
+diagrams and images created by the owner). This repository is not open
+source. Its original content is publicly visible for portfolio and review
+purposes only and may not be used, copied, modified or distributed without
+the owner's prior written permission.
+
+Third-party content is subject to its own terms and is not covered by this
+notice. For example, map data shown in images is © OpenStreetMap
+contributors (ODbL, https://www.openstreetmap.org/copyright), and map
+basemaps, software interfaces and vehicle models visible in screenshots
+(e.g. QGroundControl, PX4, Gazebo) remain subject to their owners' terms.
